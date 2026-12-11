@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание площадок Казани</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="city">Казань · Афиша</p>
+      <h1>Расписание площадок</h1>
+    </div>
+  </header>
+  <main class="container">
+    <section class="filters" aria-label="Выбор площадки и даты">
+      <label for="venue">Площадка
+        <select id="venue" disabled></select>
+      </label>
+      <label for="day">Дата
+        <input type="date" id="day" required disabled>
+      </label>
+      <button type="button" id="sample" hidden>Учебный пример</button>
+    </section>
+    <section class="schedule" aria-labelledby="schedule-title">
+      <div class="heading">
+        <div>
+          <h2 id="schedule-title">Расписание дня</h2>
+          <p id="address" hidden></p>
+        </div>
+        <p class="zone">Казанское время · UTC+3</p>
+      </div>
+      <p id="status" role="status"></p>
+      <button type="button" id="retry" hidden>Повторить загрузку</button>
+      <ol id="timeline" aria-label="События и свободные интервалы"></ol>
+    </section>
+  </main>
+</body>
+</html>
